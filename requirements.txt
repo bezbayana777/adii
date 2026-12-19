@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+numpy>=1.26
+tifffile>=2023.9.26
+pillow>=10
+scipy>=1.11
+scikit-image>=0.22

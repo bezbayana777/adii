@@ -1,0 +1,7 @@
+{
+  "seconds": 2834.805273899983,
+  "best_epoch": 18,
+  "threshold": 0.45,
+  "peak_gpu_allocated_mb": 157.52197265625,
+  "weights_sha256": "727e40461f4f5ab106f16f9bb16336fd9562201a8a8a5c06919253374abadd31"
+}

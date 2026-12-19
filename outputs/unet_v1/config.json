@@ -1,0 +1,17 @@
+{
+  "seed": 20261219,
+  "width": 16,
+  "crop": 192,
+  "batch": 2,
+  "accumulation": 2,
+  "epochs": 20,
+  "steps": 96,
+  "learning_rate": 0.001,
+  "loss": "0.5 BCE(pos_weight=2) + 0.5 soft Dice",
+  "normalization": "sequence percentiles 0.5/99.8",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.5",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "threads": 2,
+  "selection": "mean frame Dice on five fixed frames per validation sequence; threshold .5; final threshold on full validation only"
+}

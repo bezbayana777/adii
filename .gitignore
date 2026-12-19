@@ -1,0 +1,14 @@
+.venv/
+data/
+outputs/*
+!outputs/unet_v1/
+outputs/unet_v1/*
+!outputs/unet_v1/best.pt
+!outputs/unet_v1/config.json
+!outputs/unet_v1/split.json
+!outputs/unet_v1/test.json
+!outputs/unet_v1/classic_test.json
+!outputs/unet_v1/completed.json
+!outputs/unet_v1/RESULTS.md
+__pycache__/
+*.py[cod]
